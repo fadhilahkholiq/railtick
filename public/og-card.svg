@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#fdfcfc" />
+  <rect x="48" y="48" width="1104" height="534" rx="4" fill="#f8f7f7" stroke="#201d1d" stroke-width="2" />
+  <rect x="88" y="92" width="68" height="44" rx="4" fill="#201d1d" />
+  <text x="122" y="122" text-anchor="middle" fill="#fdfcfc" font-family="monospace" font-size="24" font-weight="700">rt</text>
+  <text x="176" y="124" fill="#201d1d" font-family="monospace" font-size="34" font-weight="700">RailTick</text>
+  <text x="88" y="210" fill="#201d1d" font-family="monospace" font-size="42" font-weight="700">Interactive Regex &amp; Cron Visualizer</text>
+  <text x="88" y="262" fill="#424245" font-family="monospace" font-size="24">SVG Railroad Diagrams · ReDoS Worker Guard · Multi-TZ Cron Simulator</text>
+  <rect x="88" y="328" width="1024" height="196" rx="4" fill="#201d1d" />
+  <path d="M138 426h72m176 0h72m176 0h72m176 0h180" stroke="#fdfcfc" stroke-width="3" />
+  <rect x="210" y="394" width="176" height="64" rx="4" fill="#302c2c" stroke="#007aff" stroke-width="2" />
+  <text x="298" y="433" text-anchor="middle" fill="#fdfcfc" font-family="monospace" font-size="22" font-weight="700">?(year)\d{4}</text>
+  <rect x="458" y="394" width="176" height="64" rx="4" fill="#302c2c" stroke="#646262" stroke-width="2" />
+  <text x="546" y="433" text-anchor="middle" fill="#fdfcfc" font-family="monospace" font-size="22" font-weight="700">*/15 9-17</text>
+  <rect x="706" y="394" width="176" height="64" rx="4" fill="#302c2c" stroke="#30d158" stroke-width="2" />
+  <text x="794" y="433" text-anchor="middle" fill="#fdfcfc" font-family="monospace" font-size="22" font-weight="700">PASS · 100%</text>
+  <text x="88" y="556" fill="#646262" font-family="monospace" font-size="18">100% Client-Side · Zero Telemetry · Cloudflare Pages Ready</text>
+</svg>

@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #201d1d;
+  --color-on-primary: #fdfcfc;
+  --color-ink: #201d1d;
+  --color-ink-deep: #0f0000;
+  --color-charcoal: #302c2c;
+  --color-body: #424245;
+  --color-mute: #646262;
+  --color-stone: #6e6e73;
+  --color-ash: #9a9898;
+  --color-canvas: #fdfcfc;
+  --color-surface-soft: #f8f7f7;
+  --color-surface-card: #f1eeee;
+  --color-surface-dark: #201d1d;
+  --color-surface-dark-elevated: #302c2c;
+  --color-hairline: rgba(15, 0, 0, 0.12);
+  --color-hairline-strong: #646262;
+  --color-on-dark: #fdfcfc;
+  --color-on-dark-mute: #9a9898;
+  --color-accent: #007aff;
+  --color-accent-hover: #0056b3;
+  --color-accent-active: #004085;
+  --color-warning: #ff9f0a;
+  --color-warning-hover: #cc7f08;
+  --color-warning-active: #995f06;
+  --color-danger: #ff3b30;
+  --color-danger-hover: #d70015;
+  --color-danger-active: #a50011;
+  --color-success: #30d158;
+
+  --font-primary: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-mono: var(--font-primary);
+
+  --text-display-xl: 38px;
+  --text-display-xl--line-height: 1.5;
+  --text-heading-md: 16px;
+  --text-heading-md--line-height: 1.5;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.5;
+  --text-body-strong: 16px;
+  --text-body-strong--line-height: 1.5;
+  --text-body-tight: 16px;
+  --text-body-tight--line-height: 1;
+  --text-link-md: 16px;
+  --text-link-md--line-height: 1.5;
+  --text-button-md: 16px;
+  --text-button-md--line-height: 2;
+  --text-caption-md: 14px;
+  --text-caption-md--line-height: 2;
+
+  --spacing-xxs: 1px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-xxl: 32px;
+  --spacing-section: 96px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-primary);
+    letter-spacing: 0;
+  }
+
+  select option {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-primary);
+  }
+}
+
+/* CodeMirror 6 RailTick token & sync decorations */
+.rt-cm-tok-group {
+  color: var(--color-accent-active);
+  font-weight: 700;
+}
+
+.rt-cm-tok-assertion {
+  color: var(--color-warning-active);
+  font-weight: 700;
+}
+
+.rt-cm-tok-class {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.rt-cm-tok-charset {
+  color: var(--color-accent-hover);
+  font-weight: 600;
+}
+
+.rt-cm-tok-quantifier {
+  color: var(--color-danger-hover);
+  font-weight: 700;
+}
+
+.rt-cm-tok-backref {
+  color: var(--color-accent-active);
+  text-decoration: underline dotted rgba(0, 122, 255, 0.5);
+}
+
+.rt-cm-tok-literal {
+  color: var(--color-ink);
+}
+
+.rt-cm-hover-highlight {
+  background-color: rgba(0, 122, 255, 0.14);
+  outline: 1px solid rgba(0, 122, 255, 0.45);
+  border-radius: 2px;
+}
+
+.rt-cm-error-underline {
+  background-color: rgba(255, 59, 48, 0.12);
+  text-decoration: wavy underline var(--color-danger);
+  text-underline-offset: 3px;
+}
+
+/* CodeMirror 6 Cron segment colors */
+.rt-cron-seg-second {
+  color: var(--color-stone);
+  font-weight: 700;
+}
+
+.rt-cron-seg-minute {
+  color: var(--color-accent-active);
+  font-weight: 700;
+}
+
+.rt-cron-seg-hour {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.rt-cron-seg-dayOfMonth {
+  color: var(--color-warning-active);
+  font-weight: 700;
+}
+
+.rt-cron-seg-month {
+  color: var(--color-danger-hover);
+  font-weight: 700;
+}
+
+.rt-cron-seg-dayOfWeek {
+  color: var(--color-ink);
+  font-weight: 700;
+  text-decoration: underline rgba(15, 0, 0, 0.25);
+  text-underline-offset: 3px;
+}
+
+.rt-cron-seg-year {
+  color: var(--color-mute);
+  font-weight: 700;
+}

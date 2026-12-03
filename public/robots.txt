@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://railtick.pages.dev/sitemap.xml
