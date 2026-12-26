@@ -1,4 +1,4 @@
-# RailTick — Interactive Regex & Cron Visualizer
+# RailTick
 
 **RailTick** is a client-side, privacy-first **Interactive Regex & Cron Visualizer** built for static deployment on **Cloudflare Pages**. It parses Regular Expressions and Cron schedules directly in the browser—rendering SVG railroad diagrams, human-readable explanations, multi-timezone execution tables, calendar heatmaps, and unit test assertions with zero backend servers or telemetry.
 
